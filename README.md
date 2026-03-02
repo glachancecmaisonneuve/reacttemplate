@@ -8,7 +8,7 @@ Les librairies suivantes ont été activées:
 - Font-Awesome
 - React Router V6
 
-Pour l'utiliser, utiliser les commandes suivantes
+Pour l'utiliser, dans le dossier où vous voulez créer le projet, utiliser les commandes suivantes
 
 ```bash
 npm install degit --global
